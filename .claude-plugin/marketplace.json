@@ -1,0 +1,16 @@
+{
+  "name": "antialgorithm",
+  "owner": {
+    "name": "The Vetto authors"
+  },
+  "metadata": {
+    "description": "Stops the safe, average first pick on any creative choice left open to the AI: names, stories, palettes, layouts, slogans."
+  },
+  "plugins": [
+    {
+      "name": "antialgorithm",
+      "source": "./",
+      "description": "Stops the safe, average first pick on any creative choice left open to the AI: names, stories, palettes, layouts, slogans."
+    }
+  ]
+}
